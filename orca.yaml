@@ -1,0 +1,2 @@
+scripts:
+  setup: bash "${ORCA_WORKTREE_PATH}/scripts/setup.sh"
